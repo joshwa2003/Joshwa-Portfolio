@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.bf538fe7.css",
-    "main.js": "/static/js/main.9880c15a.js",
+    "main.js": "/static/js/main.e97fecb2.js",
     "static/media/RainbowTrust-img.png": "/static/media/RainbowTrust-img.2cfabe551da97e940b15.png",
     "static/media/Hotstar-img.png": "/static/media/Hotstar-img.e6bc2e60eb1f92d7c0d8.png",
     "static/media/Restaurant-img.png": "/static/media/Restaurant-img.6e4e37cc74442b5ba52e.png",
@@ -28,10 +28,10 @@
     "static/media/bluestock-b2b.svg": "/static/media/bluestock-b2b.bf3ce121164efa13f483c21df10be6d8.svg",
     "index.html": "/index.html",
     "main.bf538fe7.css.map": "/static/css/main.bf538fe7.css.map",
-    "main.9880c15a.js.map": "/static/js/main.9880c15a.js.map"
+    "main.e97fecb2.js.map": "/static/js/main.e97fecb2.js.map"
   },
   "entrypoints": [
     "static/css/main.bf538fe7.css",
-    "static/js/main.9880c15a.js"
+    "static/js/main.e97fecb2.js"
   ]
 }
