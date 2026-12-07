@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c1c27"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="60" y="60" width="680" height="330" rx="18" fill="#171721" stroke="#10b981" stroke-width="1.5"/>
+  <text x="100" y="130" fill="#6ee7b7" font-family="monospace" font-size="16">github.com/joshwa2003/lost-and-found</text>
+  <text x="100" y="185" fill="#f3f4f6" font-family="sans-serif" font-size="34" font-weight="bold">Lost &amp; Found Portal</text>
+  <text x="100" y="230" fill="#9ca3af" font-family="sans-serif" font-size="18">Campus Item Reporting, Search &amp; Claim Verification System</text>
+  <rect x="100" y="275" width="130" height="34" rx="8" fill="#854CE6" opacity="0.25" stroke="#854CE6"/>
+  <text x="124" y="297" fill="#e9d5ff" font-family="monospace" font-size="14">React.js</text>
+  <rect x="246" y="275" width="130" height="34" rx="8" fill="#306EE8" opacity="0.25" stroke="#306EE8"/>
+  <text x="270" y="297" fill="#bfdbfe" font-family="monospace" font-size="14">Node.js</text>
+  <rect x="392" y="275" width="140" height="34" rx="8" fill="#10b981" opacity="0.2" stroke="#10b981"/>
+  <text x="416" y="297" fill="#a7f3d0" font-family="monospace" font-size="14">MongoDB</text>
+</svg>

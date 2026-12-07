@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bf538fe7.css",
+    "main.js": "/static/js/main.9880c15a.js",
+    "static/media/RainbowTrust-img.png": "/static/media/RainbowTrust-img.2cfabe551da97e940b15.png",
+    "static/media/Hotstar-img.png": "/static/media/Hotstar-img.e6bc2e60eb1f92d7c0d8.png",
+    "static/media/Restaurant-img.png": "/static/media/Restaurant-img.6e4e37cc74442b5ba52e.png",
+    "static/media/lms.png": "/static/media/lms.3e76844408ec6813fc9f.png",
+    "static/media/Team member-img.png": "/static/media/Team member-img.8292f5a5ff238dc97339.png",
+    "static/media/pms.png": "/static/media/pms.59d5fc519a729942a8b5.png",
+    "static/media/todo-img.png": "/static/media/todo-img.6918322c5d14e9d632cd.png",
+    "static/media/vc.png": "/static/media/vc.da52bb0e970ef1b849fa.png",
+    "static/media/piqv.png": "/static/media/piqv.303c697ad5bbca9b11f4.png",
+    "static/media/SKMS.png": "/static/media/SKMS.3383d5505fa129c452eb.png",
+    "static/media/SA-clg.webp": "/static/media/SA-clg.814adbfc5f042fb0e482.webp",
+    "static/media/sa-engineering.jpeg": "/static/media/sa-engineering.2dd46650d722f2fafe30.jpeg",
+    "static/media/vercel-img.png": "/static/media/vercel-img.09d8d4313da1955db545.png",
+    "static/media/iochunt-banner.svg": "/static/media/iochunt-banner.cf938130dadbbda287fdd3ab09d93bbe.svg",
+    "static/media/chat-app.svg": "/static/media/chat-app.168a9fc29f0d8df4720016911bcf65da.svg",
+    "static/media/hrm-system.svg": "/static/media/hrm-system.785748bd33bfe3f69931c6b66437abe0.svg",
+    "static/media/security-lab.svg": "/static/media/security-lab.9f58cb124f10046bfcb96da5873451c4.svg",
+    "static/media/lost-found.svg": "/static/media/lost-found.f0c37f5473b925cab3488b0cbb1aae80.svg",
+    "static/media/rentora.svg": "/static/media/rentora.cffb9b3b5bd7bd381a9a84012e7d45ec.svg",
+    "static/media/job-tracker.svg": "/static/media/job-tracker.f08a306de7bddd3d3fdcc2a5d8a8b51e.svg",
+    "static/media/django-project.svg": "/static/media/django-project.4827ccee28cbf8eedc6aa1750bea5ba6.svg",
+    "static/media/event-mgmt.svg": "/static/media/event-mgmt.b4ad31205e416d6f61e8e16717386084.svg",
+    "static/media/money-tracker.svg": "/static/media/money-tracker.f907c3765451f54551e1bbf7fd89e2fc.svg",
+    "static/media/bluestock-b2b.svg": "/static/media/bluestock-b2b.bf3ce121164efa13f483c21df10be6d8.svg",
+    "index.html": "/index.html",
+    "main.bf538fe7.css.map": "/static/css/main.bf538fe7.css.map",
+    "main.9880c15a.js.map": "/static/js/main.9880c15a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf538fe7.css",
+    "static/js/main.9880c15a.js"
+  ]
+}
